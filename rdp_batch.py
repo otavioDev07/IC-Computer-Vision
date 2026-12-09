@@ -76,7 +76,7 @@ def process_image(image_path: Path, output_path: Path) -> tuple[bool, int]:
     fig, axes = plt.subplots(2, 3, figsize=(16, 10))
     stages: list[tuple[np.ndarray, str, str | None]] = [
         (img, "1. Imagem original", "gray"),
-        (thresh, "2. Threshold adaptativo", "gray"),
+        (thresh, "2. Binarização de Otsu", "gray"),
         (closed_image, "3. Fechamento morfológico", "gray"),
         (dilated_image, "4. Dilatação", "gray"),
     ]
